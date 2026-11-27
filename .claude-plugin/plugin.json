@@ -3,7 +3,7 @@
   "version": "0.1.2",
   "description": "Create PDFs using a website’s actual typography, design tokens, and component patterns, then verify every printed page.",
   "author": {
-    "name": "Compound Labs",
+    "name": "Isaiah Kim",
     "url": "https://github.com/kyisaiah47"
   },
   "homepage": "https://github.com/kyisaiah47/brand-pdf",

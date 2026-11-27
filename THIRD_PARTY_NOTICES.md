@@ -1,7 +1,7 @@
 # Third-party notices
 
 The package's authored skill, renderer, print helpers, and fictional example are
-Copyright 2026 Compound Labs. Third-party dependencies are obtained through npm
+Copyright 2026 Isaiah Kim. Third-party dependencies are obtained through npm
 and are not relicensed by this package:
 
 - **Playwright** 1.64.1, Microsoft Corporation, Apache-2.0.

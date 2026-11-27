@@ -1,4 +1,4 @@
-/* Copyright 2026 Compound Labs. All rights reserved.
+/* Copyright 2026 Isaiah Kim. All rights reserved.
    Minimal print mechanics. Load the brand's tokens and component CSS first.
    Override geometry for A4/custom sizes in the document's own print stylesheet. */
 @page { size: Letter; margin: 0.75in; }

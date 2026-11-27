@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Copyright 2026 Compound Labs. All rights reserved.
+// Copyright 2026 Isaiah Kim. All rights reserved.
 import { access, mkdir, writeFile } from 'node:fs/promises';
 import { constants } from 'node:fs';
 import path from 'node:path';

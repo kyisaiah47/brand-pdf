@@ -115,7 +115,7 @@ private brand packs, machine paths, customer information, mandatory studio
 credits, and personal design rules. It uses an isolated bundled Chromium renderer
 instead of a fixed system-browser executable.
 
-Copyright 2026 Compound Labs. All rights reserved. See [LICENSE](LICENSE) for
+Copyright 2026 Isaiah Kim. All rights reserved. See [LICENSE](LICENSE) for
 installation and internal-use permission. Third-party dependency notices are in
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
